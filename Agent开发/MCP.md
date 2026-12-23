@@ -15,4 +15,23 @@
 <img width="884" height="375" alt="image" src="https://github.com/user-attachments/assets/ef19adba-2020-45e1-ae02-4e7aeb32d49a" />
 2.传输方式
 - 本地 : stdio输出(键盘,鼠标等输入)
-- 远程: Streamable HTTP请求
+- 远程: StreamableHTTP请求
+
+## Streamable HTTP
+
+## stdio
+1. 标准输入(std in):终端输入
+2. 标准输出(std out):正常结果
+3. 标准错误(std eer):错误结果
+<img width="1021" height="507" alt="image" src="https://github.com/user-attachments/assets/64e71703-fe29-4ee9-9f01-b9d866f5fffd" />
+父子进程
+
+
+
+
+
+
+
+
+
+
