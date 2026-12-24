@@ -25,5 +25,17 @@
 - references/
 - script/
 
+## 渐进式披露
+- 简单理解: 一开始只给最少的信息,让对方知道有什么,真正要使用的时候,再一层层给出细节.
+- 优点: 效率快,节省成本,不容易出错,好扩展.
+- 懒加载: 先展示主要的部分,目录.(name+description)
+
+### 客户端如何实现渐进式披露
+1. 发现: 加载目录
+2. 解析:解析skill.md
+> <img width="494" height="349" alt="image" src="https://github.com/user-attachments/assets/f7f9b4db-f32c-4cad-99aa-4358fca47929" />
+3. 把目录告诉模型
+4. 激活skill
+
 
 
