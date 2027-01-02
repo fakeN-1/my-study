@@ -1,1 +1,1 @@
-数据库+FastAPI+kafka
+数据库+FastAPI
